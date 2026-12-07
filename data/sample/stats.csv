@@ -1,0 +1,4 @@
+player_id,season,player_name,team_id,minutes,performance,age,position
+S01,2024,Sample One,T01,1000,2.5,25,G
+S02,2024,Sample Two,T02,600,-0.4,29,F
+S03,2024,Sample Three,,200,0.2,22,C

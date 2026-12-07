@@ -1,0 +1,9 @@
+# Raw and processed source data may have restricted reuse rights.
+data/raw/
+data/processed/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+.DS_Store

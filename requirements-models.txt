@@ -1,0 +1,2 @@
+# Version used to test Phase 4 prototypes in this environment.
+numpy==2.4.4

@@ -1,0 +1,7 @@
+source_venue_id,source_name,source_city,physical_venue_key,evidence_url,scope_and_limit
+5779,Arena Ciudad de Mexico,Mexico City,arena_ciudad_de_mexico,https://mexicocity.cdmx.gob.mx/venues/mexico-city-arena/,Name and city crosswalk; no coordinates or time zone assigned
+4008,Mexico City Arena,Mexico City,arena_ciudad_de_mexico,https://www.nba.com/game/0022300172,2023 game record identifies Arena CDMX; no coordinates or time zone assigned
+6271,Bercy Arena,Paris,accor_arena_paris,https://cdn.nba.com/teams/uploads/sites/1610612739/2024/01/240111-bkncle-notes.pdf,2024 game documented as Accor Arena; no coordinates or time zone assigned
+10660,Accor Arena,Paris,accor_arena_paris,https://www.nba.com/game/ind-vs-sas-0022400633,2025 game location; no coordinates or time zone assigned
+2590,O2 Arena (ENG),London,the_o2_london,https://www.nba.com/news/nba-london-game-2019-official-release,2019 game location; no coordinates or time zone assigned
+6272,The O2,London,the_o2_london,https://pr.nba.com/grizzlies-magic-berlin-london-2026-games/,2026 game location; no coordinates or time zone assigned

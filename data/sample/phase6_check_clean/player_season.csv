@@ -1,0 +1,4 @@
+player_id,season,player_name,team_id,minutes,performance,age,position,salary_usd,cap_usd,salary_share,contract_type
+S01,2024,Sample One,T01,1000.0,2.5,25.0,G,5000000.0,100000000.0,0.05,other
+S02,2024,Sample Two,T02,600.0,-0.4,29.0,F,,,,unknown
+S03,2024,Sample Three,,200.0,0.2,22.0,C,,,,unknown

@@ -1,0 +1,2 @@
+# Optional for the Phase 3 notebook plot; prototype report needs only Python.
+matplotlib==3.10.9

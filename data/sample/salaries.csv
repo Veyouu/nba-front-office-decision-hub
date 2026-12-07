@@ -1,0 +1,4 @@
+player_id,season,salary_usd,cap_usd,contract_type
+S01,2024,5000000,100000000,other
+S02,2024,,100000000,unknown
+S04,2024,1000000,100000000,unknown

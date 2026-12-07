@@ -1,0 +1,118 @@
+{
+  "min_minutes": 500,
+  "top_fraction": 0.25,
+  "folds": [
+    {
+      "season_n": 2020,
+      "training_latest_season": 2019,
+      "season_n_rows": 40,
+      "ineligible_season_n_rows": 0,
+      "candidate_count": 40,
+      "unseen_position_count": 0,
+      "selected_count": 10,
+      "selected_with_outcome": 10,
+      "selected_ids": [
+        "TEST00",
+        "TEST07",
+        "TEST16",
+        "TEST19",
+        "TEST23",
+        "TEST26",
+        "TEST28",
+        "TEST30",
+        "TEST31",
+        "TEST39"
+      ],
+      "candidates_by_contract_type": {
+        "maximum": 0,
+        "other": 20,
+        "rookie_scale": 20,
+        "unknown": 0,
+        "veteran_minimum": 0
+      },
+      "selected_by_contract_type": {
+        "maximum": 0,
+        "other": 5,
+        "rookie_scale": 5,
+        "unknown": 0,
+        "veteran_minimum": 0
+      },
+      "selected_missing_outcome": 0,
+      "all_with_outcome": 40,
+      "all_missing_outcome": 0,
+      "selected_hits": 3,
+      "selected_hit_rate": 0.3,
+      "selected_hit_rate_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "all_hits": 16,
+      "all_hit_rate": 0.4,
+      "all_hit_rate_wilson_95": [
+        0.2634832568429192,
+        0.5540410633965381
+      ],
+      "selected_performance_improved": 8,
+      "mae_salary_share": 0.004989316876966013,
+      "naive_mean_mae_salary_share": 0.0077711606114392985
+    },
+    {
+      "season_n": 2021,
+      "training_latest_season": 2020,
+      "season_n_rows": 40,
+      "ineligible_season_n_rows": 0,
+      "candidate_count": 40,
+      "unseen_position_count": 0,
+      "selected_count": 10,
+      "selected_with_outcome": 10,
+      "selected_ids": [
+        "TEST08",
+        "TEST09",
+        "TEST11",
+        "TEST12",
+        "TEST20",
+        "TEST21",
+        "TEST22",
+        "TEST25",
+        "TEST29",
+        "TEST30"
+      ],
+      "candidates_by_contract_type": {
+        "maximum": 0,
+        "other": 20,
+        "rookie_scale": 20,
+        "unknown": 0,
+        "veteran_minimum": 0
+      },
+      "selected_by_contract_type": {
+        "maximum": 0,
+        "other": 5,
+        "rookie_scale": 5,
+        "unknown": 0,
+        "veteran_minimum": 0
+      },
+      "selected_missing_outcome": 0,
+      "all_with_outcome": 40,
+      "all_missing_outcome": 0,
+      "selected_hits": 5,
+      "selected_hit_rate": 0.5,
+      "selected_hit_rate_wilson_95": [
+        0.236593090512564,
+        0.7634069094874361
+      ],
+      "all_hits": 17,
+      "all_hit_rate": 0.425,
+      "all_hit_rate_wilson_95": [
+        0.28509392559950375,
+        0.5780493145800892
+      ],
+      "selected_performance_improved": 4,
+      "mae_salary_share": 0.005204762981263456,
+      "naive_mean_mae_salary_share": 0.0072045960613647386
+    }
+  ],
+  "definition": "Hit: positive out-of-time predicted minus observed salary share in N+1.",
+  "baseline": "Hit rate among all eligible season-N candidates with observable N+1 outcomes.",
+  "limitations": "Observed survivors only; salary persistence can mechanically inflate hit rate.",
+  "data_label": "SYNTHETIC TEST ONLY"
+}

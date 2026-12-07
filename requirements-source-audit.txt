@@ -1,0 +1,2 @@
+# Read-only workbook audit; version available in the desktop runtime.
+openpyxl==3.1.5

@@ -1,0 +1,60 @@
+{
+  "seasons": [
+    {
+      "season": "2024",
+      "rows": 3,
+      "metrics": {
+        "minutes": {
+          "n": 3,
+          "missing": 0,
+          "min": 200.0,
+          "median": 600.0,
+          "max": 1000.0
+        },
+        "performance": {
+          "n": 3,
+          "missing": 0,
+          "min": -0.4,
+          "median": 0.2,
+          "max": 2.5
+        },
+        "age": {
+          "n": 3,
+          "missing": 0,
+          "min": 22.0,
+          "median": 25.0,
+          "max": 29.0
+        },
+        "salary_share": {
+          "n": 1,
+          "missing": 2,
+          "min": 0.05,
+          "median": 0.05,
+          "max": 0.05
+        }
+      },
+      "missing_position": 0,
+      "contract_types": {
+        "other": 1,
+        "unknown": 2
+      }
+    }
+  ],
+  "rows": 3,
+  "salary_only_keys": [
+    [
+      "S04",
+      "2024"
+    ]
+  ],
+  "missing_salary_keys": [
+    [
+      "S02",
+      "2024"
+    ],
+    [
+      "S03",
+      "2024"
+    ]
+  ]
+}
