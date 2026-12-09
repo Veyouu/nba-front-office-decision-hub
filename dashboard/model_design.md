@@ -1,6 +1,6 @@
 # Power BI model design — specification only
 
-**Status: blocked for real reporting.** No `.pbix`, populated Power BI model, real NBA findings, or verified DAX exists. Source use rights and eight-season row coverage are unresolved; SQL has not been run; salary/fatigue prototypes have only synthetic tests. A usable player value metric, confirmed contracts, real backtest, arena reference and team payroll data remain unavailable. Use only permitted, validated real data for a real report. Synthetic outputs must remain labeled test-only and must never appear as NBA findings.
+**Status update 2026-12-09:** A separate single-table ARC model and web report exist; a three-table ARC PBIP prototype has been generated but its TMDL, DAX and Desktop rendering remain untested. The broader decision model is blocked. Real ARC descriptive findings exist; salary/fatigue prototypes have only synthetic tests. ARC SQL has been run against real data; the broader SQL schema has only synthetic checks. Salary and schedule use rights and complete coverage remain unresolved. A usable player value metric, confirmed contracts, real backtest, arena reference and team payroll data remain unavailable. Use only permitted, validated real data for a real report. Synthetic outputs must remain labeled test-only and must never appear as NBA findings.
 
 ## Reporting tables that must be built and validated first
 

@@ -1,0 +1,7 @@
+relationship fdcf8d9f-3bf5-4b4b-9e36-16503fdf91b8
+	fromColumn: arc_player_season.player_id
+	toColumn: arc_player.player_id
+
+relationship 416937b3-5747-47bb-9ced-c1dffd213ca1
+	fromColumn: arc_player_season.season
+	toColumn: arc_season.season

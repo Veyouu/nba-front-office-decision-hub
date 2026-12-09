@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "247ce34a7578754447fa",
+  "position": {
+    "x": 64,
+    "y": 40,
+    "z": 1000,
+    "height": 80,
+    "width": 1792,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "NBA FRONT OFFICE DECISION HUB  /  GM Trade Target Board",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "40px",
+                      "color": "#14243B"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -147,3 +147,8 @@ IF ( NOT ISBLANK ( CurrentPlayer ) && [Candidate Eligible] = 1
 ```
 
 Place a unique player label on board rows, filter the table visual to `[Board Top Five] = 1`, and require a single season, scenario and contract category. Score is positive value gap, ranked only within the selected type; the player key breaks ties. Five rows are an upper limit: fewer qualifying players means fewer rows. Keep `unknown` separately labeled. The precomputed eligibility criteria must include the scenario's team situation and as-of date. A five-player list is a screening board, not proof of trade feasibility. Test `ALLSELECTED`, parameter behavior and ties in Power BI.
+
+
+## ARC-only project measures — generated, not runtime-tested (2026-12-09)
+
+The draft TMDL `_Measures` table in `NBA_Front_Office_Hub.SemanticModel` contains `Board rows` (count of player-season records in filter context), `Qualified rows` (count where the publisher's qualification flag is true), and `ARC rating` (the single ARC value in the current player-season context, otherwise blank). These are separate from the proposed salary/fatigue measures above. They have not been run in Power BI Desktop. Do not sum ARC across players or seasons.

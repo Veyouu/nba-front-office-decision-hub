@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "570bba07b28a5d8819bb",
+  "displayName": "Player Value Explorer",
+  "displayOption": "FitToPage",
+  "height": 1080,
+  "width": 1920
+}

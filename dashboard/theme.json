@@ -1,0 +1,10 @@
+{
+  "name": "NBA Front Office - Midnight",
+  "dataColors": ["#59D6C9", "#F0B85A", "#A9B8CF", "#8FAEE5", "#C4A5DB"],
+  "background": "#111827",
+  "foreground": "#F5F7FA",
+  "tableAccent": "#59D6C9",
+  "good": "#59D6C9",
+  "neutral": "#A9B8CF",
+  "bad": "#F0B85A"
+}
