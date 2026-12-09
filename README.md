@@ -1,6 +1,6 @@
 # NBA Front Office Decision Hub
 
-**Status: partially validated; the requested decision hub remains incomplete.** The project explores roster value, payroll efficiency and schedule stress using Python, MySQL and Power BI. A separate [retrospective ARC v2 descriptive report](reports/luma_arc_v2_retrospective.md) now uses real, CC BY 4.0-licensed LUMA ratings for eight seasons. Salary-model, fatigue and backtest prototypes have been exercised on **synthetic test data only**; their real-data coverage and usage rights remain unresolved. There is no validated salary-value finding, player trade recommendation or `.pbix`.
+**Status: partially validated; the requested decision hub remains incomplete.** The project explores roster value, payroll efficiency and schedule stress using Python, MySQL and Power BI. A separate [retrospective ARC v2 descriptive report](reports/luma_arc_v2_retrospective.md) now uses real, CC BY 4.0-licensed LUMA ratings for eight seasons. Salary-model, fatigue and backtest prototypes have been exercised on **synthetic test data only**; their real-data coverage and usage rights remain unresolved. There is no validated salary-value finding, player trade recommendation or `.pbix`. A seven-page PBIP prototype has been generated and schema-checked, but its semantic model and rendering have not been tested in Desktop.
 
 ## The decision
 
@@ -24,8 +24,8 @@ A front office needs a defensible way to screen potential player targets while d
 | SQL | Original proposed schema and separate ARC descriptive schema | Both execute in temporary MySQL 8.4; real ARC data reconciles row by row. The wider salary/game schema has only synthetic fixture checks. |
 | EDA | Descriptive script, one illustrated notebook, and an ARC v2 retrospective report | ARC report uses real LUMA ratings; the notebook remains synthetic and ran in a Jupyter kernel during the Phase 0 audit. |
 | Models | Time-aware salary baseline, N+1 backtest and preliminary fatigue regression | Synthetic tests only; no real NBA fit or backtest. Fatigue uncertainty needs repeated-team dependence assessment. |
-| Power BI | A verified single-table ARC web semantic model and [three ARC CSV tables](data/powerbi/README.md); proposed layouts and DAX | The requested decision model and report are not built; no `.pbix` or tested decision DAX. |
-| GM memo | [Decision memo](reports/decision_memo.md) | Current recommendation is to clear evidence gaps before producing a board; no player names asserted. |
+| Power BI | [Saved ARC web explorer](https://app.powerbi.com/groups/1857ab45-3a5c-4a0a-b575-38062cdef7cf/reports/5b039219-04e3-4fb6-8397-9a4f170e5a5b/205b98d9dff950a75e47?experience=power-bi), [ARC tables](data/powerbi/README.md), and [PBIP prototype](dashboard/PROJECT_README.md) | Web explorer is descriptive only. PBIP report files pass schema checks, but TMDL, refresh, DAX and Desktop rendering are untested; decision pages remain blocked. |
+| GM memo | [Decision memo](reports/decision_memo.md) | Three real retrospective ARC examples; trade targets and salary findings remain unavailable. |
 
 **Salary-value headline:** Not available. The real ARC-only report documents descriptive historical impact rankings, not contract value. The three requested decision case studies must come from verified real outputs, not from synthetic fixtures. No backtest success is claimed.
 
@@ -96,3 +96,7 @@ A temporary MySQL Community server verified an ARC-only star schema using real r
 ## Identity and venue review — 2026-12-09
 
 A [follow-up](docs/source_identity_venue_followup_2026-12-09.md) documents 22 player-season identity leads, a one-season DunkAPI game sample with stated modeling and publication terms, and historical venue-location candidates. These checks do not certify salary joins or travel venues; full salary and game-source rights and eight-season coverage remain open.
+
+## Power BI handoff — 2026-12-09
+
+Open the [ARC-only web explorer](https://app.powerbi.com/groups/1857ab45-3a5c-4a0a-b575-38062cdef7cf/reports/5b039219-04e3-4fb6-8397-9a4f170e5a5b/205b98d9dff950a75e47?experience=power-bi), or follow [the PBIP prototype instructions](dashboard/PROJECT_README.md) on a Windows machine with Power BI Desktop. The project definition passed PBIR schema validation; it has not been opened or rendered in Desktop. The seven pages are largely status placeholders, and the custom theme is a separate file.
