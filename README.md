@@ -92,3 +92,7 @@ The [LUMA ARC v2 retrospective](reports/luma_arc_v2_retrospective.md) reports ac
 ## MySQL and schedule follow-up — 2026-12-09
 
 A temporary MySQL Community server verified an ARC-only star schema using real records; the broader salary/game model remains unpopulated. A local review filter excludes NBA Cup finals from regular-season schedule counts. See [the follow-up](docs/part1_followup_2026-12-09.md) for commands, tests and remaining rights and data gates.
+
+## Identity and venue review — 2026-12-09
+
+A [follow-up](docs/source_identity_venue_followup_2026-12-09.md) documents 22 player-season identity leads, a one-season DunkAPI game sample with stated modeling and publication terms, and historical venue-location candidates. These checks do not certify salary joins or travel venues; full salary and game-source rights and eight-season coverage remain open.
