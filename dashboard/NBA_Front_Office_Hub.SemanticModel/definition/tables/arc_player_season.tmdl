@@ -1,0 +1,66 @@
+table arc_player_season
+	column season
+		dataType: string
+		sourceColumn: season
+		summarizeBy: none
+
+	column player_id
+		dataType: string
+		sourceColumn: player_id
+		summarizeBy: none
+		isHidden
+
+	column source_team
+		dataType: string
+		sourceColumn: source_team
+		summarizeBy: none
+
+	column games
+		dataType: int64
+		sourceColumn: games
+		summarizeBy: none
+
+	column arc_per_100
+		dataType: double
+		sourceColumn: arc_per_100
+		summarizeBy: none
+
+	column impact_per_100
+		dataType: double
+		sourceColumn: impact_per_100
+		summarizeBy: none
+
+	column offense_per_100
+		dataType: double
+		sourceColumn: offense_per_100
+		summarizeBy: none
+
+	column defense_per_100
+		dataType: double
+		sourceColumn: defense_per_100
+		summarizeBy: none
+
+	column qualified
+		dataType: boolean
+		sourceColumn: qualified
+		summarizeBy: none
+
+	column source_rank
+		dataType: int64
+		sourceColumn: source_rank
+		summarizeBy: none
+
+	column model_version
+		dataType: string
+		sourceColumn: model_version
+		summarizeBy: none
+
+	partition arc_player_season = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolderPath & "arc_player_season.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"season", type text}, {"player_id", type text}, {"source_team", type text}, {"games", Int64.Type}, {"arc_per_100", type number}, {"impact_per_100", type number}, {"offense_per_100", type number}, {"defense_per_100", type number}, {"qualified", type logical}, {"source_rank", Int64.Type}, {"model_version", type text}}, "en-US")
+				in
+				    Typed

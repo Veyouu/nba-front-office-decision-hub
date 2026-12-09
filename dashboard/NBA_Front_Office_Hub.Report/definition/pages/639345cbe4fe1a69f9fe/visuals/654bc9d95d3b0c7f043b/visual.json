@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "654bc9d95d3b0c7f043b",
+  "position": {
+    "x": 64,
+    "y": 40,
+    "z": 1000,
+    "height": 80,
+    "width": 1792,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "NBA FRONT OFFICE DECISION HUB  /  Team Efficiency",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "40px",
+                      "color": "#14243B"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

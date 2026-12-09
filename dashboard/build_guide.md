@@ -1,3 +1,5 @@
+> **2026-12-09 update:** A limited ARC-only web report and a schema-checked PBIP prototype now exist. See [project setup](PROJECT_README.md) and the [seven-page manual guide](manual_build_guide.md). The decision dashboard, model refresh and Desktop checks remain incomplete.
+
 # Power BI build guide and verification plan
 
 **No `.pbix` has been created or validated.** Do not start a real-data build until publisher terms, coverage, adapters, joins, model features and reporting-table contracts are cleared. The SQL schema currently lacks several reporting tables described in [model_design.md](model_design.md); create and validate them upstream first. A Mac user may need access to a supported Power BI Desktop environment. This document does not assert installation or licensing availability.
@@ -19,8 +21,8 @@
 | Eight completed seasons in each required input | Per-season counts reconcile to source | Blocked — real files not verified. |
 | Source and public-use rights | Terms documented for intended modeling and publication | Blocked — unresolved. |
 | Reporting table grains and joins | Unique keys; no lost or duplicated fact rows | Not run — tables do not exist. |
-| DAX, relationships, filters and visual totals | Match independent calculations under tested contexts | Not run — Power BI unavailable/not opened. |
-| Trade board slider and ties | Only eligible, within-budget rows; at most five | Not run — no semantic model. |
+| DAX, relationships, filters and visual totals | Match independent calculations under tested contexts | Not run — the proposed decision model and visuals have not been built or tested. A separate single-table ARC model was opened and checked in Power BI web. |
+| Trade board slider and ties | Only eligible, within-budget rows; at most five | Not run — no trade-board semantic model; the separate ARC-only web model does not contain trade-board data. |
 | Model effects, intervals, sample counts, backtest | Match validated real model outputs | Blocked — no real outputs; fatigue dependence caveat unresolved. |
 | `.pbix` refresh and visual accessibility | Opens, refreshes and matches design | Not run — no `.pbix` built. |
 

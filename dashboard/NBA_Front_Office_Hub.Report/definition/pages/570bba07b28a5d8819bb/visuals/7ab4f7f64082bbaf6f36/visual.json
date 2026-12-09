@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "7ab4f7f64082bbaf6f36",
+  "position": {
+    "x": 64,
+    "y": 496,
+    "z": 2000,
+    "height": 448,
+    "width": 1792,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "arc_season"
+                    }
+                  },
+                  "Property": "season"
+                }
+              },
+              "queryRef": "arc_season.season",
+              "nativeQueryRef": "season"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "arc_player"
+                    }
+                  },
+                  "Property": "player_name"
+                }
+              },
+              "queryRef": "arc_player.player_name",
+              "nativeQueryRef": "player_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "arc_player_season"
+                    }
+                  },
+                  "Property": "source_team"
+                }
+              },
+              "queryRef": "arc_player_season.source_team",
+              "nativeQueryRef": "source_team"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "arc_player_season"
+                    }
+                  },
+                  "Property": "games"
+                }
+              },
+              "queryRef": "arc_player_season.games",
+              "nativeQueryRef": "games"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "arc_player_season"
+                    }
+                  },
+                  "Property": "arc_per_100"
+                }
+              },
+              "queryRef": "arc_player_season.arc_per_100",
+              "nativeQueryRef": "arc_per_100"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "arc_player_season"
+                    }
+                  },
+                  "Property": "source_rank"
+                }
+              },
+              "queryRef": "arc_player_season.source_rank",
+              "nativeQueryRef": "source_rank"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

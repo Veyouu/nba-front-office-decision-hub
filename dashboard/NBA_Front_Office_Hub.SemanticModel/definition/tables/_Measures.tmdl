@@ -1,0 +1,23 @@
+table _Measures
+
+	measure 'Board rows' = COUNTROWS(arc_player_season)
+		formatString: #,0
+		displayFolder: Coverage
+
+	measure 'Qualified rows' = CALCULATE(COUNTROWS(arc_player_season), arc_player_season[qualified] = TRUE())
+		formatString: #,0
+		displayFolder: Coverage
+
+	measure 'ARC rating' = SELECTEDVALUE(arc_player_season[arc_per_100])
+		formatString: 0.00
+		displayFolder: Impact
+
+	column Value
+		dataType: int64
+		isHidden
+		sourceColumn: [Value]
+		summarizeBy: none
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW("Value", BLANK())

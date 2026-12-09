@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "674cda06bbd1c370d41e",
+  "position": {
+    "x": 64,
+    "y": 280,
+    "z": 1000,
+    "height": 170,
+    "width": 1792,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "LUMA ARC v2, CC BY 4.0; filtered from the published one-year boards. Source: https://github.com/lumahoops/NBA | License: https://creativecommons.org/licenses/by/4.0/ . Snapshot 2026-12-07. Board membership is not a complete NBA player census; qualification thresholds are not independently verified.",
+                    "textStyle": {
+                      "fontFamily": "Segoe UI",
+                      "fontSize": "24px",
+                      "color": "#34465D"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
