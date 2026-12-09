@@ -1,6 +1,6 @@
 # Part 1 status — 9 December 2026
 
-**Partial; blocked on data, rights and database availability.** No purchases or subscriptions were made. Nothing in this status converts a candidate source or match into a cleared input.
+**Partial; blocked on data and rights.** A later temporary MySQL test is documented in the [follow-up](part1_followup_2026-12-09.md). No purchases or subscriptions were made. Nothing in this status converts a candidate source or match into a cleared input.
 
 ## Completed in this increment
 
@@ -16,9 +16,9 @@
 2. **Player identity:** 2,508 original exact-name salary candidates and 184 unresolved entries are not certified joins. Subsequent alias reviews are leads, not approval of salaries or identities. The missing two seasons have not been reconciled.
 3. **Games and venues:** current ESPN-derived schedule rights are unconfirmed; seven source venues are contradicted, 94 neutral flags disagree across sources, and venue geography and historical dates are incomplete. The NBA Cup championship must be excluded from ordinary regular-season analysis. The fatigue analysis remains blocked.
 4. **Time leakage:** ARC v2 is retrospective; its presence in later published files does not prove historical decision-time availability. Do not run a purported out-of-sample backtest with it until that issue is resolved.
-5. **SQL:** no MySQL client or server, Docker, Podman or Homebrew was available at this check. Existing schema, views and validation remain unexecuted. The ARC CSVs are not a substitute for the requested loaded and tested MySQL star schema.
+5. **SQL:** At the earlier check no MySQL runtime was available. A subsequent temporary MySQL Community test executed the original schema with synthetic rows and reconciled a separate real ARC star schema; see the [follow-up](part1_followup_2026-12-09.md). The broader salary/game model still needs real inputs and validation.
 6. **Remaining project deliverables:** real-data salary and fatigue analysis, independently verified decision findings, trade targets, three decision case studies, finished memo and interview answers, full Power BI exports and their reconciliation remain incomplete. Existing interview content describes the prototype. Part 2 PBIP/report work has not been started.
 
 ## Verification
 
-Run `python3 -m unittest discover -s tests -v` , `python3 src/validate_arc_tables.py`, and `python3 src/validate_arc_report.py` from the project root with the frozen ARC raw source present. Source-dependent integration tests skip when it is missing; the separate reconciliation command then cannot run. The existing `.gitignore` excludes `data/raw/` and `data/processed/`, so a clean clone must acquire the documented raw input separately. The published, attributed ARC extract itself is tracked. SQL, DAX and Desktop rendering were not verified.
+Run `python3 -m unittest discover -s tests -v` , `python3 src/validate_arc_tables.py`, and `python3 src/validate_arc_report.py` from the project root with the frozen ARC raw source present. Source-dependent integration tests skip when it is missing; the separate reconciliation command then cannot run. The existing `.gitignore` excludes `data/raw/` and `data/processed/`, so a clean clone must acquire the documented raw input separately. The published, attributed ARC extract itself is tracked. At the earlier check SQL, DAX and Desktop rendering were not verified; the later MySQL checks are documented in the follow-up. DAX and Desktop rendering remain unverified.

@@ -21,7 +21,7 @@ A front office needs a defensible way to screen potential player targets while d
 |---|---|---|
 | Sources | Local ARC v2, six-season salary workbook, and eight-season schedule files | Salary and schedule reuse rights, completeness, salary definition and 2024–26 salary coverage unresolved; [source inventory](docs/data_sources.md). |
 | Cleaning | Standardized player-season join, duplicate checks and missing-salary report | Tested on synthetic fixtures; no real-source adapters or real joins. |
-| SQL | Proposed MySQL star schema, views and validation queries | Not run: no MySQL environment available in this session. |
+| SQL | Original proposed schema and separate ARC descriptive schema | Both execute in temporary MySQL 8.4; real ARC data reconciles row by row. The wider salary/game schema has only synthetic fixture checks. |
 | EDA | Descriptive script, one illustrated notebook, and an ARC v2 retrospective report | ARC report uses real LUMA ratings; the notebook remains synthetic and ran in a Jupyter kernel during the Phase 0 audit. |
 | Models | Time-aware salary baseline, N+1 backtest and preliminary fatigue regression | Synthetic tests only; no real NBA fit or backtest. Fatigue uncertainty needs repeated-team dependence assessment. |
 | Power BI | A verified single-table ARC web semantic model and [three ARC CSV tables](data/powerbi/README.md); proposed layouts and DAX | The requested decision model and report are not built; no `.pbix` or tested decision DAX. |
@@ -88,3 +88,7 @@ The [LUMA ARC v2 retrospective](reports/luma_arc_v2_retrospective.md) reports ac
 ## ARC export verification — 2026-12-09
 
 `python3 src/validate_arc_tables.py` checks each ARC fact record against the frozen source and verifies both dimensions. It reconciles 3,179 player-season records, 864 players, eight seasons and 2,991 publisher-qualified rows. The [table guide](data/powerbi/README.md) records attribution, keys, types, limitations and rebuild instructions. These descriptive tables do not resolve the salary or schedule blockers; they do not automatically update the existing web model.
+
+## MySQL and schedule follow-up — 2026-12-09
+
+A temporary MySQL Community server verified an ARC-only star schema using real records; the broader salary/game model remains unpopulated. A local review filter excludes NBA Cup finals from regular-season schedule counts. See [the follow-up](docs/part1_followup_2026-12-09.md) for commands, tests and remaining rights and data gates.
