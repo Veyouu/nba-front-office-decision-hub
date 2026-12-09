@@ -7,7 +7,7 @@
 
 ## Observation
 
-The project has a tested synthetic workflow for reconciling player-season rows, estimating salary gaps with earlier-season training, and checking the following season. Candidate source listings suggest the planned historical seasons may be obtainable, but actual row coverage and permission for the intended modeling and public reporting have not been established. No real NBA dataset has been analyzed. We do not yet have a verified established performance metric, contract-type classification, complete team payroll, or usable game-and-arena inputs.
+A real retrospective ARC v2 source covers eight season boards, but it measures estimated impact rather than salary value. Its historical point-in-time availability is not verified. The salary and fatigue workflows remain tested on synthetic data only: the local salary workbook covers six target seasons, and rights and definitions are unresolved. Contract-type classification, comparable team payroll, and validated game-and-arena inputs are not available. See the [ARC descriptive report](luma_arc_v2_retrospective.md) and [data audit](../docs/audit_report.md).
 
 ## Interpretation
 

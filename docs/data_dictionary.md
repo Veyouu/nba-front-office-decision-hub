@@ -32,3 +32,7 @@ Keys are surrogate IDs unless described otherwise. Foreign keys refer to corresp
 ## Phase 4 fatigue input contract
 
 The prototype takes one row per team-game with `game_id`, `season`, `margin` (team points minus opponent points), `home`, `back_to_back`, `three_in_four`, `four_in_six` (binary indicators), `travel_1000_miles` (straight-line miles divided by 1,000), `timezone_abs_hours` (absolute change in date-aware venue UTC offset), `altitude_1000_m` (venue elevation in kilometers), and `pregame_opponent_strength` (unit and construction to be defined using only prior games). It drops rows with missing fields and reports their count. These are proposed features, not verified source columns; see [Phase 4](phase4_models.md).
+
+## Actual ARC Power BI tables — 2026-12-09
+
+The real, source-reconciled ARC-only tables and field types are documented in [data/powerbi/README.md](../data/powerbi/README.md). These use a season label such as `2018-19` and a start-year sort column; the proposed prototype inputs above use an end-year convention. Do not join those conventions without an explicit conversion. The proposed salary and game contracts remain unverified.
